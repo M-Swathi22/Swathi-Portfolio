@@ -1,0 +1,43 @@
+/* ===== ONE theme for the whole site: change colours, font and sizes here ===== */
+:root {
+  --bg: #061417;
+  --bg-soft: #0a1d21;
+  --card: #0c2226;
+  --border: rgba(255, 138, 101, 0.2);
+  --text: #eef7f5;
+  --muted: #93adac;
+  --accent: #ff8a65;
+  --accent-light: #ffc6a8;
+  --accent-2: var(--accent-light);
+  --on-accent: #1d0d07;
+
+  /* one font everywhere */
+  --font: 'Outfit', system-ui, sans-serif;
+  --mono: var(--font);
+
+  /* sizes */
+  --fs-heading: clamp(1.5rem, 3vw, 2rem);  /* every section heading */
+  --fs-title: 1.35rem;                     /* card / item titles */
+  --fs-text: 1.05rem;                      /* all content text */
+  --fs-small: 0.85rem;                     /* labels, tags, buttons */
+}
+
+/* same heading style in every section */
+.section-title {
+  margin: 0 0 44px;
+  text-align: center;
+  font-size: var(--fs-heading);
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.section-title::after {
+  content: '';
+  display: block;
+  width: 90px;
+  height: 1px;
+  margin: 18px auto 0;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+}
