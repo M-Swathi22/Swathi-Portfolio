@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { House, Code2, GraduationCap, LayoutGrid, Mail, FileText } from 'lucide-react'
+import resume from "../assets/resume.pdf";
 
 const links = [
   { id: 'home', label: 'Home', Icon: House },
@@ -207,10 +208,10 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <a href="/resume.pdf" target="_blank" rel="noreferrer" className="nav-resume">
-          <FileText size={18} strokeWidth={1.8} />
-          Resume
-        </a>
+       <a href={resume} target="_blank" rel="noreferrer" className="nav-resume">
+  <FileText size={18} strokeWidth={1.8} />
+  Resume
+</a>
       </header>
     </>
   )
